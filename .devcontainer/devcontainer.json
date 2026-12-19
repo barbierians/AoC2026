@@ -1,0 +1,11 @@
+{
+    "name": "Advent of Code - Swift",
+    "image": "swift:6.2-noble",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "swiftlang.swift-vscode"
+            ]
+        }
+    }
+}
